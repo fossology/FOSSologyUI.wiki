@@ -1,4 +1,4 @@
-### Getting Started
+## Getting Started
 
 ### Installation
 * [Installation from Source](https://github.com/fossology/FOSSologyUI/wiki/Installation)
