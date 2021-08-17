@@ -14,6 +14,8 @@ We are following the [Airbnb JavaScript Style Guide](https://airbnb.io/javascrip
 
 - Prefer using arrow functions.
 
+- Prefer using `.then` and `.catch` instead of `async` and `await`.
+
 - Prefer using functional components.
 
 - Avoid using `PropTypes.array` or `PropTypes.object`. Instead use `PropTypes.arrayOf(PropTypes.string)` or `PropTypes.shape({id: PropTypes.number})` respectively.
