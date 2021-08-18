@@ -9,6 +9,8 @@
 - Look out for "Allowed origins for REST API"
 - Set the value to "http://localhost:3000"
 
+![image](https://user-images.githubusercontent.com/54680709/124949150-f183db80-e02e-11eb-8c5f-757a7a321d88.png)
+
 ## Installation Steps :walking:
 
 ### 1. Fork it :fork_and_knife:
